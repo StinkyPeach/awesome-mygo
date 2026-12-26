@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "clash-moon",
+	"name": "Clash Moon",
+	"author": "Stinky Peach",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "network",
+	"url": "https://github.com/StinkyPeach/clash-moon",
+	"repo": "StinkyPeach/clash-moon",
+	"summary": {
+		"en": "A modern native desktop client for Mihomo on Windows, Linux, and macOS.",
+		"zh-CN": "现代化的 Mihomo 原生桌面客户端，支持 Windows、Linux 和 macOS。",
+		"zh-TW": "現代化的 Mihomo 原生桌面用戶端，支援 Windows、Linux 和 macOS。",
+		"ja": "Windows、Linux、macOS に対応したモダンな Mihomo 用ネイティブデスクトップクライアント。",
+		"ko": "Windows, Linux, macOS를 지원하는 현대적인 Mihomo용 네이티브 데스크톱 클라이언트."
+	},
+	"description": {
+		"en": "Clash Moon is a modern native desktop proxy client for Mihomo on Windows, Linux, and macOS. It supports system proxy and TUN routing, subscription profiles, parallel latency tests, real-time traffic and connection monitoring, and system tray integration.",
+		"zh-CN": "Clash Moon 是一款基于 Mihomo 的现代化原生桌面代理客户端，适用于 Windows、Linux 和 macOS。支持系统代理和 TUN 路由，可管理订阅配置、并行测试多个节点的延迟、实时监控流量和连接状态，并集成系统托盘。",
+		"zh-TW": "Clash Moon 是一款基於 Mihomo 的現代化原生桌面代理用戶端，適用於 Windows、Linux 和 macOS。支援系統代理和 TUN 路由，可管理訂閱設定檔、同時測試多個節點的延遲、即時監控流量和連線狀態，並整合系統匣。",
+		"ja": "Clash Moon は、Windows、Linux、macOS に対応したモダンな Mihomo 用ネイティブデスクトッププロキシクライアントです。システムプロキシと TUN ルーティング、サブスクリプションプロファイルの管理、複数ノードの遅延の並列測定、トラフィックと接続状況のリアルタイム監視、システムトレイとの連携に対応しています。",
+		"ko": "Clash Moon은 Windows, Linux, macOS에서 사용할 수 있는 현대적인 Mihomo 기반 네이티브 데스크톱 프록시 클라이언트입니다. 시스템 프록시와 TUN 라우팅, 구독 프로필 관리, 여러 노드의 지연 시간 병렬 측정, 실시간 트래픽 및 연결 상태 모니터링, 시스템 트레이 연동을 지원합니다."
+	},
+	"icon": {
+		"file": "clash-moon.webp"
+	},
+	"screenshot": "clash-moon.webp",
+	"added": "2026-12-27T02:30:04Z"
+}
